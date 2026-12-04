@@ -1,0 +1,45 @@
+BASELINE: original ESA verification
+BASELINE VERIFIED | HV=0.641156661942 | SCORE=-6411.56661942
+START | budget=5000 | archive=100 | HV=0.641156661942
+TASK 1 | struct=(8, 4, 0, 8, 2, 1) | same=True | bestJ1=0.734688 (template 0.734688) | gain=0.000e+00 | used=96/5000 | HV=0.641156661942 | 8s
+TASK 2 | struct=(10, 7, 0, 10, 5, 0) | same=True | bestJ1=0.722377 (template 0.722377) | gain=0.000e+00 | used=192/5000 | HV=0.641156661942 | 17s
+TASK 3 | struct=(10, 5, 0, 10, 5, 0) | same=False | bestJ1=0.729987 (template 0.723275) | gain=0.000e+00 | used=384/5000 | HV=0.641156661942 | 33s
+TASK 4 | struct=(8, 2, 4, 8, 2, 1) | same=True | bestJ1=0.739992 (template 0.739992) | gain=0.000e+00 | used=480/5000 | HV=0.641156661942 | 40s
+TASK 5 | struct=(8, 2, 0, 8, 2, 1) | same=False | bestJ1=0.743621 (template 0.737333) | gain=0.000e+00 | used=672/5000 | HV=0.641156661942 | 54s
+TASK 6 | struct=(5, 7, 0, 10, 5, 0) | same=True | bestJ1=0.728417 (template 0.728417) | gain=0.000e+00 | used=768/5000 | HV=0.641156661942 | 62s
+TASK 7 | struct=(5, 10, 0, 10, 3, 0) | same=False | bestJ1=0.734423 (template 0.724162) | gain=0.000e+00 | used=960/5000 | HV=0.641156661942 | 79s
+TASK 8 | struct=(10, 7, 0, 10, 4, 0) | same=False | bestJ1=0.730480 (template 0.722377) | gain=0.000e+00 | used=1152/5000 | HV=0.641156661942 | 99s
+TASK 9 | struct=(10, 7, 0, 10, 5, 0) | same=True | bestJ1=0.723275 (template 0.723275) | gain=0.000e+00 | used=1248/5000 | HV=0.641156661942 | 108s
+TASK 10 | struct=(8, 6, 0, 8, 2, 1) | same=True | bestJ1=0.733452 (template 0.733452) | gain=0.000e+00 | used=1344/5000 | HV=0.641156661942 | 117s
+TASK 11 | struct=(5, 9, 0, 10, 5, 0) | same=True | bestJ1=0.724851 (template 0.724851) | gain=0.000e+00 | used=1440/5000 | HV=0.641156661942 | 126s
+TASK 12 | struct=(5, 9, 0, 10, 5, 0) | same=True | bestJ1=0.726079 (template 0.726079) | gain=0.000e+00 | used=1536/5000 | HV=0.641156661942 | 137s
+TASK 13 | struct=(8, 3, 4, 8, 2, 1) | same=True | bestJ1=0.739775 (template 0.739775) | gain=0.000e+00 | used=1632/5000 | HV=0.641156661942 | 143s
+TASK 14 | struct=(5, 9, 0, 10, 5, 0) | same=True | bestJ1=0.725485 (template 0.725485) | gain=0.000e+00 | used=1728/5000 | HV=0.641156661942 | 151s
+TASK 15 | struct=(10, 7, 0, 10, 3, 0) | same=False | bestJ1=0.732250 (template 0.722377) | gain=0.000e+00 | used=1920/5000 | HV=0.641156661942 | 166s
+TASK 16 | struct=(4, 10, 0, 10, 5, 0) | same=False | bestJ1=0.740172 (template 0.724162) | gain=0.000e+00 | used=2112/5000 | HV=0.641156661942 | 186s
+TASK 17 | struct=(5, 9, 0, 10, 3, 0) | same=False | bestJ1=0.734796 (template 0.725485) | gain=0.000e+00 | used=2304/5000 | HV=0.641156661942 | 200s
+TASK 18 | struct=(10, 7, 0, 10, 5, 0) | same=True | bestJ1=0.722377 (template 0.722377) | gain=0.000e+00 | used=2400/5000 | HV=0.641156661942 | 209s
+TASK 19 | struct=(8, 7, 0, 10, 5, 0) | same=False | bestJ1=0.728171 (template 0.723275) | gain=0.000e+00 | used=2592/5000 | HV=0.641156661942 | 225s
+TASK 20 | struct=(6, 4, 0, 8, 2, 3) | same=False | bestJ1=0.750107 (template 0.735942) | gain=0.000e+00 | used=2784/5000 | HV=0.641156661942 | 240s
+TASK 21 | struct=(10, 7, 0, 9, 5, 0) | same=False | bestJ1=0.729355 (template 0.722377) | gain=0.000e+00 | used=2976/5000 | HV=0.641156661942 | 255s
+TASK 22 | struct=(5, 10, 0, 10, 5, 0) | same=True | bestJ1=0.724162 (template 0.724162) | gain=0.000e+00 | used=3072/5000 | HV=0.641156661942 | 264s
+TASK 23 | struct=(8, 2, 6, 5, 2, 6) | same=True | bestJ1=0.746250 (template 0.746250) | gain=0.000e+00 | used=3168/5000 | HV=0.641156661942 | 271s
+TASK 24 | struct=(5, 7, 0, 10, 5, 0) | same=False | bestJ1=0.731571 (template 0.724851) | gain=0.000e+00 | used=3360/5000 | HV=0.641156661942 | 280s
+TASK 25 | struct=(4, 2, 8, 8, 2, 1) | same=True | bestJ1=0.747257 (template 0.747257) | gain=0.000e+00 | used=3456/5000 | HV=0.641156661942 | 286s
+TASK 26 | struct=(8, 4, 0, 8, 2, 1) | same=True | bestJ1=0.734688 (template 0.734688) | gain=0.000e+00 | used=3552/5000 | HV=0.641156661942 | 291s
+TASK 27 | struct=(7, 4, 0, 8, 2, 1) | same=False | bestJ1=0.744541 (template 0.734688) | gain=0.000e+00 | used=3744/5000 | HV=0.641156661942 | 300s
+TASK 28 | struct=(10, 7, 0, 10, 5, 0) | same=True | bestJ1=0.722377 (template 0.722377) | gain=0.000e+00 | used=3840/5000 | HV=0.641156661942 | 307s
+IMPROVED | used=3841 | struct=(5, 7, 0, 10, 3, 0) | J1=0.732582 J2=0.65000 | gain=5.269e-06 | HV=0.641161930782
+TASK 29 | struct=(5, 7, 0, 10, 3, 0) | same=True | bestJ1=0.732582 (template 0.732688) | gain=5.269e-06 | used=3936/5000 | HV=0.641161930782 | 313s
+TASK 30 | struct=(10, 7, 0, 10, 5, 0) | same=True | bestJ1=0.723275 (template 0.723275) | gain=0.000e+00 | used=4032/5000 | HV=0.641161930782 | 319s
+IMPROVED | used=4033 | struct=(4, 2, 6, 5, 2, 6) | J1=0.753993 J2=0.18000 | gain=3.984e-06 | HV=0.641165914530
+TASK 31 | struct=(4, 2, 6, 5, 2, 6) | same=True | bestJ1=0.753993 (template 0.754192) | gain=3.984e-06 | used=4128/5000 | HV=0.641165914530 | 323s
+TASK 32 | struct=(6, 4, 0, 8, 2, 1) | same=False | bestJ1=0.749792 (template 0.734688) | gain=0.000e+00 | used=4320/5000 | HV=0.641165914530 | 332s
+TASK 33 | struct=(8, 3, 0, 8, 2, 3) | same=False | bestJ1=0.743555 (template 0.735942) | gain=0.000e+00 | used=4512/5000 | HV=0.641165914530 | 341s
+TASK 34 | struct=(5, 7, 0, 10, 2, 0) | same=False | bestJ1=0.737585 (template 0.732582) | gain=0.000e+00 | used=4704/5000 | HV=0.641165914530 | 350s
+TASK 35 | struct=(8, 2, 0, 8, 2, 3) | same=False | bestJ1=0.742057 (template 0.735942) | gain=0.000e+00 | used=4896/5000 | HV=0.641165914530 | 358s
+TASK 36 | struct=(8, 4, 0, 8, 2, 3) | same=True | bestJ1=0.735942 (template 0.735942) | gain=0.000e+00 | used=4992/5000 | HV=0.641165914530 | 362s
+TASK 37 | struct=(5, 8, 0, 10, 3, 0) | same=True | bestJ1=0.731967 (template 0.731967) | gain=0.000e+00 | used=5000/5000 | HV=0.641165914530 | 363s
+FINAL ORIGINAL ESA VERIFICATION
+FINAL | baseline=0.641156661942 | new=0.641165914530 | SCORE=-6411.65914530 | candidate_evals=5000 | exact_verifications=2 | time=388s
+NEW ORIGINAL-VERIFIED RESULT | HV=0.641165914530 | /tmp/runs/cmp_v12_s2/v12_submission.json
