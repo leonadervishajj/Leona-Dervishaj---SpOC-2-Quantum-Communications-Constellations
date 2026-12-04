@@ -1,0 +1,74 @@
+BASELINE: original ESA verification
+BASELINE VERIFIED | HV=0.641184529202 | SCORE=-6411.84529202
+FAST ENGINE: ON
+IMPROVED #1 | step=39 | operator=path_relink | gain=1.966e-08 | HV=0.641184548860 | SCORE=-6411.84548860
+IMPROVED #2 | step=201 | operator=path_relink | gain=5.344e-07 | HV=0.641185083274 | SCORE=-6411.85083274
+IMPROVED #3 | step=471 | operator=path_relink | gain=1.622e-08 | HV=0.641185099495 | SCORE=-6411.85099495
+IMPROVED #4 | step=499 | operator=path_relink | gain=2.540e-08 | HV=0.641185124895 | SCORE=-6411.85124895
+Progress=500/5000 | valid=491 | invalid=4 | improved=4 | stagnation=1 | HV=0.641185124895
+IMPROVED #5 | step=595 | operator=orbit_local | gain=1.924e-09 | HV=0.641185126819 | SCORE=-6411.85126819
+IMPROVED #6 | step=612 | operator=orbit_local | gain=2.400e-07 | HV=0.641185366809 | SCORE=-6411.85366809
+IMPROVED #7 | step=634 | operator=orbit_local | gain=2.868e-08 | HV=0.641185395485 | SCORE=-6411.85395485
+IMPROVED #8 | step=635 | operator=structure_jump | gain=2.182e-07 | HV=0.641185613657 | SCORE=-6411.85613657
+IMPROVED #9 | step=1000 | operator=orbit_local | gain=3.257e-09 | HV=0.641185616913 | SCORE=-6411.85616913
+CHECKPOINT SAVED | step=1000 | HV=0.641185616913
+Progress=1000/5000 | valid=982 | invalid=8 | improved=9 | stagnation=0 | HV=0.641185616913
+IMPROVED #10 | step=1144 | operator=structure_jump | gain=2.258e-08 | HV=0.641185639498 | SCORE=-6411.85639498
+IMPROVED #11 | step=1169 | operator=orbit_local | gain=2.005e-09 | HV=0.641185641503 | SCORE=-6411.85641503
+IMPROVED #12 | step=1207 | operator=orbit_local | gain=8.348e-10 | HV=0.641185642337 | SCORE=-6411.85642337
+IMPROVED #13 | step=1224 | operator=orbit_local | gain=4.362e-09 | HV=0.641185646699 | SCORE=-6411.85646699
+IMPROVED #14 | step=1424 | operator=orbit_local | gain=1.341e-07 | HV=0.641185780751 | SCORE=-6411.85780751
+Progress=1500/5000 | valid=1470 | invalid=13 | improved=14 | stagnation=76 | HV=0.641185780751
+IMPROVED #15 | step=1621 | operator=orbit_local | gain=4.101e-08 | HV=0.641185821765 | SCORE=-6411.85821765
+IMPROVED #16 | step=1773 | operator=path_relink | gain=4.962e-10 | HV=0.641185822261 | SCORE=-6411.85822261
+IMPROVED #17 | step=1790 | operator=structure_jump | gain=1.738e-06 | HV=0.641187559833 | SCORE=-6411.87559833
+IMPROVED #18 | step=1939 | operator=orbit_local | gain=2.602e-08 | HV=0.641187585858 | SCORE=-6411.87585858
+CHECKPOINT SAVED | step=2000 | HV=0.641187585858
+Progress=2000/5000 | valid=1957 | invalid=18 | improved=18 | stagnation=61 | HV=0.641187585858
+IMPROVED #19 | step=2173 | operator=path_relink | gain=3.101e-07 | HV=0.641187895954 | SCORE=-6411.87895954
+IMPROVED #20 | step=2326 | operator=path_relink | gain=3.949e-09 | HV=0.641187899903 | SCORE=-6411.87899903
+Progress=2500/5000 | valid=2438 | invalid=24 | improved=20 | stagnation=174 | HV=0.641187899903
+IMPROVED #21 | step=2507 | operator=orbit_local | gain=2.197e-10 | HV=0.641187900122 | SCORE=-6411.87900122
+IMPROVED #22 | step=2890 | operator=structure_jump | gain=1.820e-09 | HV=0.641187901943 | SCORE=-6411.87901943
+CHECKPOINT SAVED | step=3000 | HV=0.641187901943
+Progress=3000/5000 | valid=2922 | invalid=32 | improved=22 | stagnation=110 | HV=0.641187901943
+IMPROVED #23 | step=3423 | operator=differential_orbit | gain=6.088e-09 | HV=0.641187908030 | SCORE=-6411.87908030
+IMPROVED #24 | step=3427 | operator=orbit_local | gain=1.733e-08 | HV=0.641187925364 | SCORE=-6411.87925364
+Progress=3500/5000 | valid=3407 | invalid=36 | improved=24 | stagnation=73 | HV=0.641187925364
+IMPROVED #25 | step=3565 | operator=path_relink | gain=1.100e-07 | HV=0.641188035340 | SCORE=-6411.88035340
+IMPROVED #26 | step=3599 | operator=structure_jump | gain=8.877e-08 | HV=0.641188124107 | SCORE=-6411.88124107
+IMPROVED #27 | step=3650 | operator=orbit_local | gain=1.734e-08 | HV=0.641188141444 | SCORE=-6411.88141444
+IMPROVED #28 | step=3783 | operator=orbit_local | gain=7.458e-09 | HV=0.641188148902 | SCORE=-6411.88148902
+CHECKPOINT SAVED | step=4000 | HV=0.641188148902
+Progress=4000/5000 | valid=3894 | invalid=43 | improved=28 | stagnation=217 | HV=0.641188148902
+IMPROVED #29 | step=4088 | operator=path_relink | gain=4.286e-08 | HV=0.641188191763 | SCORE=-6411.88191763
+IMPROVED #30 | step=4263 | operator=orbit_local | gain=3.439e-09 | HV=0.641188195201 | SCORE=-6411.88195201
+IMPROVED #31 | step=4349 | operator=path_relink | gain=3.460e-07 | HV=0.641188541200 | SCORE=-6411.88541200
+IMPROVED #32 | step=4351 | operator=walker_orbit | gain=1.962e-09 | HV=0.641188543163 | SCORE=-6411.88543163
+IMPROVED #33 | step=4360 | operator=path_relink | gain=8.265e-09 | HV=0.641188551428 | SCORE=-6411.88551428
+IMPROVED #34 | step=4392 | operator=path_relink | gain=5.986e-08 | HV=0.641188611284 | SCORE=-6411.88611284
+Progress=4500/5000 | valid=4385 | invalid=48 | improved=34 | stagnation=108 | HV=0.641188611284
+IMPROVED #35 | step=4840 | operator=structure_jump | gain=2.608e-08 | HV=0.641188637363 | SCORE=-6411.88637363
+CHECKPOINT SAVED | step=5000 | HV=0.641188637363
+Progress=5000/5000 | valid=4866 | invalid=55 | improved=35 | stagnation=160 | HV=0.641188637363
+
+===== V10 OPERATOR ANALYSIS =====
+Operator              Attempts    Valid  Improved       Total gain     Gain/attempt
+orbit_local                780      772        15  5.279263142e-07  6.768286080e-10
+orbit_medium               186      185         0  0.000000000e+00  0.000000000e+00
+walker_orbit               252      251         1  1.962297991e-09  7.786896789e-12
+rover_relocate             164      143         0  0.000000000e+00  0.000000000e+00
+walker_local               198      145         0  0.000000000e+00  0.000000000e+00
+gap_search                 208      206         0  0.000000000e+00  0.000000000e+00
+path_relink                991      974        12  1.477190691e-06  1.490606146e-09
+structure_jump            1145     1142         6  2.094994012e-06  1.829689094e-09
+gap_bridge                 256      255         0  0.000000000e+00  0.000000000e+00
+rover_orbit_joint          200      175         0  0.000000000e+00  0.000000000e+00
+side_transplant            327      327         0  0.000000000e+00  0.000000000e+00
+differential_orbit         293      291         1  6.087630844e-09  2.077689708e-11
+FINAL ORIGINAL ESA VERIFICATION
+FINAL ORIGINAL ESA VERIFICATION 100/100
+FINAL | baseline=0.641184529202 | new=0.641188637363 | SCORE=-6411.88637363
+CHECKPOINT SAVED | step=5000 | HV=0.641188637363
+NEW ORIGINAL-VERIFIED RECORD | HV=0.641188637363 | /tmp/runs/chain_v10_s1/pls_improved_submission.json
+ADAPTIVE PLS V10 FINISHED
