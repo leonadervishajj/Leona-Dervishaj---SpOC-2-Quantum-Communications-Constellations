@@ -12,9 +12,10 @@ results, checkpoints and submissions are untouched; new outputs live in new fold
 | island model, round 8 | 0.645659624136 | -6456.60 |
 | island model, round 14 (goal 0.646 passed) | 0.646123366893 | -6461.23 |
 | island model, round 20 (plateau) | 0.646485229999 | -6464.85 |
-| band diversity rounds | 0.646559147817 | -6465.59 |
+| band diversity rounds 1-6 | 0.646559147817 | -6465.59 |
+| band diversity rounds 7-16 (above 1st place -6466.65) | 0.646746566405 | -6467.47 |
 
-The final file is `results/v13_final/v13_submission_hv_0.646559147817.json`. It has 100 distinct, feasible vectors
+The final file is `results/v15_final/v13_submission_hv_0.646746566405.json` (the earlier `results/v13_final/` file is kept as a fallback). It has 100 distinct, feasible vectors
 and was checked with `experiments/hv_tools/verify_submission_hv.py`: the project HV,
 pygmo and the official `combine_scores` agree to the last digit.
 
@@ -59,9 +60,16 @@ was used. The structures in the final front (for example 9x9/1 + 9x4/4 at the he
 ```
 bash experiments/hv_tools/island/cycle.sh <best.json> <rounds> <first_round>
 bash experiments/hv_tools/island/bandcycle.sh <best.json> <rounds> <first_round>
-python experiments/hv_tools/verify_submission_hv.py results/v13_final/v13_submission_hv_0.646559147817.json
+python experiments/hv_tools/verify_submission_hv.py results/v15_final/v13_submission_hv_0.646746566405.json
 ```
 
 Note: the island scripts use the Linux scratch paths `/tmp/gs/pool` and `/tmp/runs`, and
 `PYTHONPATH=/tmp/shim` for the pykep shim. Change them to local folders before running
 them anywhere else.
+
+## V15 additions
+
+* `tail_scan_v15.py`: 660 new small families (16-26 satellites) for the shared tail geometry.
+  The best reached J1 0.7535 at eta 1000, against 0.7495 for the polished tail: no gain.
+* `tail_cma_v15.py`: CMA-ES with tiny steps on the tail geometry, scored by the exact whole curve: no gain.
+* Band diversity rounds 7-16 gave the jump from -6465.59 to -6467.47.
