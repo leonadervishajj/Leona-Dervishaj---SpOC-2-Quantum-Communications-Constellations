@@ -1,0 +1,6 @@
+file   : results/v13_final/v13_submission_hv_0.646559147817.json
+sha256 : f1cb690a203592e8e765458efb3ac8aae43a02d6c0c79ca95b2448c2fa187e34
+vectors: 100 | distinct: 100 | feasible: 100
+map_elites_esa.hv repr: 0.6465591478170563 | .12f: 0.646559147817
+pygmo direct      repr: 0.6465591478170563 | .12f: 0.646559147817
+combine_scores (official score): -6465.591478170562
