@@ -222,30 +222,19 @@ Rezultati lokal −6467.47 është 0.82 pikë më i mirë se −6466.65 i vendit
 
 | Faza | Algoritmi | HV më i mirë | Burimi | Roli |
 | --- | --- | --- | --- | --- |
-| tetor–6 nën | NSGA-II, NSGA-II V2 | 0.589343 (dorëzimi i parë), 0.607666 (V2) | GitHub, rillogaritur | Fronti i parë, formati i dorëzimit |
-| 10–15 nën | Pareto local search, hibrid V3–V4 | 0.613118711 | GitHub | Përmirësimi i frontit |
-| 15 nën | Optimizim HV V5–V10, BiteOpt V11 | 0.618298108 | GitHub | Kontributi në HV |
+| tetor–6 nëntor | NSGA-II, NSGA-II V2 | 0.589343 (dorëzimi i parë), 0.607666 (V2) | GitHub, rillogaritur | Fronti i parë, formati i dorëzimit |
+| 10–15 nëntor | Pareto local search, hibrid V3–V4 | 0.613118711 | GitHub | Përmirësimi i frontit |
+| 15 nëntor | Optimizim HV V5–V10, BiteOpt V11 | 0.618298108 | GitHub | Kontributi në HV |
 | 16–17 nën | MOEA/D, SMS-CMA-ES, FCMAES MODE | 0.620387120332 | GitHub | Metoda shumëobjektive |
-| 18 nën | MODE hibrid + Numba + igraph | 0.623438307132 | GitHub | Evaluator më i shpejtë |
-| 19 nën | MAP-Elites | 0.624107938431 | GitHub | Diversitet strukturash |
-| 19–24 nën | ALNS V1–V5, DE, Beam, multistart | 0.639907302360 | GitHub | Hapi i madh i parë |
-| 24–25 nën | N fiks + simulated annealing | 0.639556996776 | GitHub | Pikënisja e PLS |
-| 25 nën–3 dhj | PLS V1–V10 | 0.641156661942 | GitHub (rillogaritur) | 12 operatorë, deri 100 000 hapa |
-| 4 dhj | V12 zgjedhje e saktë roverësh | 0.641188637363 | GitHub | Roverë optimalë, verifikuesi |
-| 4–5 dhj | V13 faza + modeli me ishuj | 0.646485229999 | Raporti V13/V14 | Hapi i madh i dytë |
-| 5 dhj | V14 brezat (raundet 1–6) | 0.646559147817 | GitHub | Kaloi platonë |
-| 5 dhj | V15 brezat (raundet 7–16) | **0.646746566405** | Verifikuar | Rezultati final, −6467.47 |
-
-## Çfarë mësuam
-
-1. Në probleme shumëobjektive optimizohet i gjithë fronti Pareto, jo një konfigurim.
-2. Kombinimi i algoritmeve është më efikas se një algoritëm i vetëm.
-3. Shpejtësia e evaluatorit është vendimtare kur duhen qindra mijëra vlerësime.
-4. Mutacionet lokale nuk mjaftojnë për ndryshime të mëdha strukturore.
-5. Struktura e problemit (roverët e ndashëm, faza orbitale) vlen më shumë se buxheti më i madh.
-6. Verifikimi me evaluatorin origjinal është i domosdoshëm.
-7. Git, checkpoint-et dhe dokumentimi janë pjesë e metodës.
-8. Krahasimet bëhen me të njëjtën bazë, buxhet dhe seed-e.
+| 18 nëntor | MODE hibrid + Numba + igraph | 0.623438307132 | GitHub | Evaluator më i shpejtë |
+| 19 nëntor | MAP-Elites | 0.624107938431 | GitHub | Diversitet strukturash |
+| 19–24 nëntor | ALNS V1–V5, DE, Beam, multistart | 0.639907302360 | GitHub | Hapi i madh i parë |
+| 24–25 nëntor | N fiks + simulated annealing | 0.639556996776 | GitHub | Pikënisja e PLS |
+| 25 nëntor–3 dhjetor | PLS V1–V10 | 0.641156661942 | GitHub (rillogaritur) | 12 operatorë, deri 100 000 hapa |
+| 4 dhjetor | V12 zgjedhje e saktë roverësh | 0.641188637363 | GitHub | Roverë optimalë, verifikuesi |
+| 4–5 dhjetor | V13 faza + modeli me ishuj | 0.646485229999 | Raporti V13/V14 | Hapi i madh i dytë |
+| 5 dhjetor | V14 brezat (raundet 1–6) | 0.646559147817 | GitHub | Kaloi platonë |
+| 5 dhjetor | V15 brezat (raundet 7–16) | **0.646746566405** | Verifikuar | Rezultati final, −6467.47 |
 
 ## Struktura e kodit (`experiments/hv_tools/`)
 
@@ -261,6 +250,13 @@ Rezultati lokal −6467.47 është 0.82 pikë më i mirë se −6466.65 i vendit
 | `curve_search_v14.py`, `head_polish_v14.py` | Eksperimente V14 pa fitim të rëndësishëm |
 | `tail_scan_v15.py`, `tail_cma_v15.py` | Eksperimente V15 mbi bishtin, pa fitim |
 | `verify_submission_hv.py` | Verifikimi i një skedari dorëzimi |
+## Instalimi
+
+    conda env create -f environment.yml
+    conda activate esa-project
+    python -m pytest -q tests
+
+pykep duhet te jete versioni 2.x nga conda-forge; pip install pykep nuk funksionon.
 
 ## Verifikimi dhe riprodhimi
 
@@ -286,15 +282,3 @@ bash experiments/hv_tools/island/cycle.sh <best.json> <raunde> <raundi_i_parë>
 bash experiments/hv_tools/island/bandcycle.sh <best.json> <raunde> <raundi_i_parë>
 ```
 
-Shënime:
-
-- Dosjen e daljes vendose jashtë OneDrive (p.sh. `C:\esa_runs`) që të shmanget gabimi WinError 32.
-- Skriptet e ishujve përdorin `/tmp/gs/pool`, `/tmp/runs` dhe `PYTHONPATH=/tmp/shim` (shim minimal për pykep 2.x). Ndryshoji në dosje lokale para se t'i ekzekutosh diku tjetër.
-- Kërkimi është stokastik, prandaj një riekzekutim nuk jep saktësisht të njëjtët vektorë; verifikimi i skedarit final riprodhohet saktësisht.
-- Asnjë skedar nuk mbishkruhet: daljet hapen me `open(..., "x")`.
-
-## Shënime
-
-- Commit-i `91c4bcc` shkruan 0.64040344090, ndërsa commit-et përreth janë rreth 0.64010–0.64016: ka gjasa të jetë gabim shtypi.
-- Mesazhi i commit-it `8879b88` shkruan 0.641566619420, por HV i rillogaritur është 0.641156661942 (një "1" mungon). Vlera e saktë e nisjes është 0.641156661942.
-- Çdo vektor vjen nga ekzekutimet e këtij projekti, duke nisur nga fronti V10 i verifikuar. Nuk është përdorur asnjë zgjidhje e jashtme.
