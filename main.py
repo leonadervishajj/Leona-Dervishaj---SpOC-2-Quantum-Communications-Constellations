@@ -21,4 +21,9 @@ from matplotlib import pyplot as plt
 # Paraqitja 3D e komunikimit
 ax, path = udp.plot(x, src=1, dst=1)
 
-plt.show()
+import matplotlib
+if matplotlib.get_backend().lower() == "agg":
+    plt.savefig("baseline_3d.png", dpi=150)
+    print("Figura u ruajt te baseline_3d.png")
+else:
+    plt.show()
