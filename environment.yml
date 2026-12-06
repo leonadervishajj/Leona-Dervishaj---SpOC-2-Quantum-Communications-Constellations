@@ -1,0 +1,20 @@
+name: esa-project
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pykep=2.6
+  - pygmo>=2.19
+  - numpy
+  - scipy
+  - matplotlib
+  - seaborn
+  - networkx
+  - sgp4>=2.20
+  - numba
+  - python-igraph
+  - pytest
+  - pip
+  - pip:
+      - fcmaes
+      - cma

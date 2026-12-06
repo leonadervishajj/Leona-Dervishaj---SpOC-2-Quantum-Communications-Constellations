@@ -1,0 +1,13 @@
+# pykep 2.x instalohet vetem me conda: conda install -c conda-forge pykep=2.6
+numpy
+scipy
+matplotlib
+seaborn
+networkx
+sgp4>=2.20
+pygmo>=2.19
+numba
+igraph
+fcmaes
+cma
+pytest
