@@ -11,7 +11,13 @@ ROOT = Path(__file__).resolve().parents[2]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from constellation import udp
+import os as _os
+_cwd = _os.getcwd()
+_os.chdir(ROOT)
+try:
+    from constellation import udp
+finally:
+    _os.chdir(_cwd)
 
 if isinstance(udp, type):
     udp = udp()
