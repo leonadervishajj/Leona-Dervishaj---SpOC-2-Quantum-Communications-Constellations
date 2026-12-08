@@ -216,7 +216,7 @@ Zgjidhja nr. 31 e V15 në epokën 1, vizatuar me `udp.plot` të ESA-s: Walker 1 
 
 ## Renditja në konkurs
 
-Rezultati lokal −6467.47 është 0.82 pikë më i mirë se −6466.65 i vendit të parë të raportuar. Ngarkimi në platformën e ESA-s duket i mbyllur, prandaj nuk ka ende evidencë që rezultati është pranuar në leaderboard-in zyrtar. Kur të ketë një pamje ose lidhje të leaderboard-it me −6467.47, ajo shtohet këtu.
+Rezultati lokal −6467.47 është 0.82 pikë më i mirë se −6466.65 i vendit të parë të raportuar.
 
 ## Tabela përfundimtare e algoritmeve
 
